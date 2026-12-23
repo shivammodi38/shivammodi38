@@ -22,50 +22,76 @@
 
 ### `// PLAYER PROFILE & CURRENT MISSION`
 
-```yaml
-player: "Shivam Modi (@shivammodi38)"
-role: "1st Year B.Tech CSE (AI & ML)"
-mission: "GSoC Preparation — Open-Source & Clean Git Workflows"
-focus:
-  - "Data Structures & Algorithms in C++"
-  - "Python for Machine Learning"
-  - "Practical Web Applications (HTML, CSS, JavaScript)"
-achievements:
-  - "2nd Place — Robotics Competition"
-  - "Certificate — Prompt War (AI Prompt Engineering)"
-```
+<table>
+  <tr>
+    <td width="56%" valign="top">
+      <h4>Role &amp; Learning Trajectory <code>DEMO XP</code></h4>
+      <ul>
+        <li><strong>Current Role:</strong> 1st Year B.Tech CSE (AI &amp; ML)</li>
+        <li><strong>Learning Goals:</strong> DSA in C++, Python for ML, Open-Source</li>
+        <li><strong>Foundation Progression (Demonstration):</strong> <code>STAGE 01 // 35% DEMO</code></li>
+      </ul>
+    </td>
+    <td width="44%" valign="top">
+      <h4>Current Mission: GSoC Preparation</h4>
+      <p>Exploring beginner-friendly open-source repositories, practicing clean Git pull-request workflows, and strengthening core Python and C++ problem solving.</p>
+      <code>Open Source</code> · <code>Git Workflows</code> · <code>Active Focus</code>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### `// CAPABILITY MATRIX`
+### `// SKILL SYSTEM & CONNECTED SKILL TREE`
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-0D191B?style=for-the-badge&logo=python&logoColor=00C2C7)
-![C++](https://img.shields.io/badge/C++-0D191B?style=for-the-badge&logo=cplusplus&logoColor=00C2C7)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D191B?style=for-the-badge&logo=javascript&logoColor=FFAA33)
-![HTML5](https://img.shields.io/badge/HTML5-0D191B?style=for-the-badge&logo=html5&logoColor=00C2C7)
-![CSS3](https://img.shields.io/badge/CSS3-0D191B?style=for-the-badge&logo=css3&logoColor=00C2C7)
-![Git](https://img.shields.io/badge/Git-0D191B?style=for-the-badge&logo=git&logoColor=FFAA33)
-![GitHub](https://img.shields.io/badge/GitHub-0D191B?style=for-the-badge&logo=github&logoColor=F5F7F7)
+<img src="./assets/skill-tree.svg" width="100%" alt="Connected Skill Tree and Skill Levels" />
 
 </div>
 
 ---
 
-### `// PROJECT QUESTS`
+### `// PROJECT QUESTS (4 FEATURED BUILDS)`
 
-| Quest | Project | Description | Stack | Links |
-| :--- | :--- | :--- | :--- | :--- |
-| `01` | **CareSphere** | Patient-centric healthcare companion and triage dashboard focused on accessible symptom intake and appointment tracking. | HTML, CSS, JS | [Repo](https://github.com/shivammodi38/CareSphere) · [Live Demo](https://shivammodi38.github.io/CareSphere/) |
-| `02` | **FasalBudget** | Agricultural production planning and farm expense budgeting website built for Bihar's farmers. | Python, JS, HTML/CSS | [Repo](https://github.com/shivammodi38/fasalbudget) · [Live Demo](https://shivammodi38.github.io/fasalbudget/) |
-| `03` | **TechQuest 2027** | Responsive college festival website featuring event details, schedules, student registration, and downloadable brochures. | HTML, CSS, JS | [Repo](https://github.com/shivammodi38/collage_web_site) |
-| `04` | **Arduino RC Car** | Hardware-software embedded robotics build featuring wireless RC control. | Arduino / Embedded | [Repo](https://github.com/shivammodi38/project) |
-| `05` | **JS & Web Labs** | Responsive web design, Flexbox layouts, and JavaScript practice repositories. | HTML, CSS, JS | [JS Lab](https://github.com/shivammodi38/java-script-assignment) · [Responsive](https://github.com/shivammodi38/Resposive_Design_Assignment-) |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./images/image_1.png" width="100%" alt="CareSphere preview" />
+      <h4>CareSphere <code>QUEST 01</code></h4>
+      <p>Patient-centric healthcare companion and triage dashboard focused on accessible symptom intake and clear appointment tracking.</p>
+      <p><code>HTML</code> · <code>CSS</code> · <code>JavaScript</code></p>
+      <p><a href="https://github.com/shivammodi38/CareSphere">GitHub</a> · <a href="https://shivammodi38.github.io/CareSphere/">Live Demo</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./images/image_2.png" width="100%" alt="FasalBudget preview" />
+      <h4>FasalBudget <code>QUEST 02</code></h4>
+      <p>Farm expense and seasonal yield budgeting tool helping small-scale growers track input costs and projected margins.</p>
+      <p><code>Python</code> · <code>JavaScript</code> · <code>HTML/CSS</code></p>
+      <p><a href="https://github.com/shivammodi38/fasalbudget">GitHub</a> · <a href="https://shivammodi38.github.io/fasalbudget/">Live Demo</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./images/image_3.png" width="100%" alt="TechQuest 2027 preview" />
+      <h4>TechQuest 2027 <code>QUEST 03</code></h4>
+      <p>Event and competition hub built to organize technical tracks, team registrations, and schedule updates for student participants.</p>
+      <p><code>HTML</code> · <code>CSS</code> · <code>JavaScript</code></p>
+      <p><a href="https://github.com/shivammodi38/collage_web_site">GitHub</a> · <code>Repo Only</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./images/image_4.png" width="100%" alt="The Last Bell preview" />
+      <h4>The Last Bell <code>QUEST 04</code></h4>
+      <p>Interactive narrative web experience blending atmospheric visual storytelling with branching state-driven choices.</p>
+      <p><code>JavaScript</code> · <code>HTML/CSS</code></p>
+      <p><a href="https://github.com/shivammodi38">GitHub</a> · <code>Repo Only</code></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### `// TELEMETRY & ACTIVITY`
+### `// TELEMETRY MODULE — GITHUB ACTIVITY`
 
 <div align="center">
 
@@ -81,5 +107,30 @@ achievements:
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=shivammodi38&bg_color=0D191B&color=9CAEB0&line=00C2C7&point=FFAA33&area=true&area_color=008B95&hide_border=false&custom_title=Contribution%20Telemetry" alt="Contribution Activity Graph" width="100%" />
 
 </div>
+
+---
+
+### `// VERIFIED RECORDS — ACHIEVEMENTS & CONTACT`
+
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <h4>Achievements</h4>
+      <ul>
+        <li><strong>Robotics Competition (<code>2ND PLACE</code>):</strong> Secured second-place finish in hardware-software robotics challenge.</li>
+        <li><strong>Prompt War (<code>CERTIFICATE</code>):</strong> Awarded participation certificate for structured AI prompt engineering.</li>
+      </ul>
+    </td>
+    <td width="42%" valign="top">
+      <h4>Contact &amp; Links</h4>
+      <p>Open to student collaborations, open-source mentorship, and first-year engineering internships.</p>
+      <ul>
+        <li><a href="https://shivammodi38.github.io/">Live Interactive Portfolio</a></li>
+        <li><a href="https://github.com/shivammodi38">GitHub Profile</a></li>
+        <li><a href="https://www.linkedin.com/in/shivam-modi-ab1b07423">LinkedIn Profile</a></li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D191B,50:008B95,100:090F10&height=100&section=footer" width="100%" alt="Footer Wave" />
