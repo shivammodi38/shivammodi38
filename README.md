@@ -8,6 +8,7 @@
 
 <br/>
 
+[![Live Portfolio](https://img.shields.io/badge/LIVE_PORTFOLIO-DEV_ASCENSION-00C2C7?style=for-the-badge&logo=googlechrome&logoColor=090F10)](https://shivammodi38.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-shivammodi38-008B95?style=for-the-badge&logo=github&logoColor=F5F7F7)](https://github.com/shivammodi38)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Shivam_Modi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=F5F7F7)](https://www.linkedin.com/in/shivam-modi-ab1b07423)
 [![Repositories](https://img.shields.io/badge/Repositories-10_Public-0D191B?style=for-the-badge&logo=github&logoColor=00C2C7)](https://github.com/shivammodi38?tab=repositories)
