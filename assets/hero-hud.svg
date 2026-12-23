@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-label="DEV ASCENSION — Shivam Modi Holographic HUD">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090F10"/>
+      <stop offset="55%" stop-color="#0D191B"/>
+      <stop offset="100%" stop-color="#090F10"/>
+    </linearGradient>
+    <radialGradient id="tealGlow" cx="76%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#00C2C7" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#008B95" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#090F10" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00C2C7" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00C2C7" stop-opacity="0.55"/>
+      <stop offset="65%" stop-color="#FFAA33" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#00C2C7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="xpGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#008B95"/>
+      <stop offset="100%" stop-color="#00C2C7"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="8" y="8" width="944" height="284" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="8" y="8" width="944" height="284" rx="16" fill="url(#bgGrad)"/>
+    <rect x="8" y="8" width="944" height="284" rx="16" fill="url(#tealGlow)"/>
+
+    <path d="M 32 52 L 32 130 L 68 166" fill="none" stroke="#164447" stroke-width="1"/>
+    <path d="M 920 240 L 920 175 L 885 140" fill="none" stroke="#164447" stroke-width="1"/>
+
+    <rect x="8" y="10" width="944" height="2" fill="url(#scanGrad)">
+      <animate attributeName="y" values="10;290;10" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.9;0" dur="6s" repeatCount="indefinite"/>
+    </rect>
+
+    <g transform="translate(52, 46)">
+      <rect x="0" y="0" width="210" height="26" rx="13" fill="#0A2E33" stroke="#00C2C7" stroke-width="1"/>
+      <circle cx="16" cy="13" r="4" fill="#00C2C7">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="28" y="17" fill="#F5F7F7" font-family="monospace" font-size="11" font-weight="600" letter-spacing="1">DEV LEVELING SYSTEM</text>
+
+      <rect x="220" y="0" width="150" height="26" rx="13" fill="#132326" stroke="#164447" stroke-width="1"/>
+      <text x="295" y="17" text-anchor="middle" fill="#9CAEB0" font-family="monospace" font-size="11" letter-spacing="1">CSE AI &amp; ML</text>
+
+      <text x="0" y="78" fill="#F5F7F7" font-family="sans-serif" font-size="40" font-weight="800" letter-spacing="2">SHIVAM MODI</text>
+      <text x="0" y="108" fill="#FFAA33" font-family="sans-serif" font-size="16" font-weight="600">First-Year B.Tech CSE (AI &amp; ML) Builder</text>
+      <text x="0" y="138" fill="#9CAEB0" font-family="sans-serif" font-size="13">Building practical web systems, AI-assisted workflows &amp; open-source foundations.</text>
+
+      <text x="0" y="176" fill="#9CAEB0" font-family="monospace" font-size="11">CURRENT MISSION // GSoC PREPARATION</text>
+      <rect x="0" y="186" width="380" height="8" rx="4" fill="#132326" stroke="#164447" stroke-width="1"/>
+      <rect x="1" y="187" width="240" height="6" rx="3" fill="url(#xpGrad)">
+        <animate attributeName="width" values="180;260;180" dur="5s" repeatCount="indefinite"/>
+      </rect>
+      <text x="392" y="194" fill="#FFAA33" font-family="monospace" font-size="11">ACTIVE</text>
+    </g>
+
+    <g transform="translate(765, 146)">
+      <g>
+        <circle cx="0" cy="0" r="106" fill="none" stroke="#164447" stroke-width="1.5" stroke-dasharray="10 8"/>
+        <circle cx="0" cy="0" r="96" fill="none" stroke="#00C2C7" stroke-width="2" stroke-dasharray="60 150" stroke-linecap="round" opacity="0.85"/>
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="20s" repeatCount="indefinite"/>
+      </g>
+      <g>
+        <circle cx="0" cy="0" r="82" fill="none" stroke="#FFAA33" stroke-width="1.2" stroke-dasharray="3 9" opacity="0.7"/>
+        <path d="M 0 -90 L 0 -76 M 0 76 L 0 90 M -90 0 L -76 0 M 76 0 L 90 0" stroke="#FFAA33" stroke-width="2" stroke-linecap="round"/>
+        <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="14s" repeatCount="indefinite"/>
+      </g>
+
+      <circle cx="0" cy="0" r="56" fill="#0A2E33" stroke="#00C2C7" stroke-width="1.5"/>
+      <text x="0" y="-4" text-anchor="middle" fill="#F5F7F7" font-family="monospace" font-size="22" font-weight="700">&lt;SM/&gt;</text>
+      <text x="0" y="18" text-anchor="middle" fill="#00C2C7" font-family="monospace" font-size="10" letter-spacing="1.5">B.TECH Y1</text>
+
+      <rect x="-86" y="92" width="172" height="22" rx="11" fill="#090F10" stroke="#00C2C7" stroke-width="1"/>
+      <circle cx="-70" cy="103" r="3.5" fill="#34D399">
+        <animate attributeName="opacity" values="0.4;1;0.4" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="6" y="107" text-anchor="middle" fill="#F5F7F7" font-family="monospace" font-size="10">SYSTEM: ONLINE</text>
+    </g>
+  </g>
+
+  <rect x="8" y="8" width="944" height="284" rx="16" fill="none" stroke="#164447" stroke-width="1.5"/>
+</svg>

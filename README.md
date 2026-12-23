@@ -1,9 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090F10,50:008B95,100:0D191B&height=180&section=header&text=SHIVAM%20MODI&fontSize=44&fontColor=00C2C7&animation=fadeIn&fontAlignY=38&desc=DEV%20ASCENSION%20%E2%80%A2%20B.TECH%20CSE%20(AI%20%26%20ML)&descAlignY=60&descSize=16&descColor=FFAA33" width="100%" alt="Shivam Modi Header" />
+<img src="./assets/hero-hud.svg" width="100%" alt="DEV ASCENSION — Shivam Modi Holographic HUD" />
 
-<a href="https://github.com/shivammodi38">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=00C2C7&center=true&vCenter=true&width=640&lines=First-Year+B.Tech+CSE+(AI+%26+ML)+Builder;Mission%3A+GSoC+Preparation+%26+Open+Source;C%2B%2B+%7C+Python+%7C+JavaScript+%7C+Git+%26+GitHub" alt="Typing SVG" />
+<br/>
+
+<a href="https://shivammodi38.github.io/">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3200&pause=900&color=00C2C7&center=true&vCenter=true&width=640&lines=First-Year+B.Tech+CSE+(AI+%26+ML)+Builder;Mission%3A+GSoC+Preparation+%26+Open+Source;C%2B%2B+%7C+Python+%7C+JavaScript+%7C+Git+%26+GitHub" alt="Typing SVG" />
 </a>
 
 <br/>
